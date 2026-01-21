@@ -1,7 +1,8 @@
-import { StyleSheet, Text, View } from "react-native";
+import { StyleSheet, View } from "react-native";
 import { COLORS } from "./constants/colors";
 import Button from "./components/ui/common/Button/Button";
 import { useRouter } from "expo-router";
+import AppText from "./components/ui/common/Text/Text";
 
 export default function Index() {
   const router = useRouter();
@@ -11,7 +12,15 @@ export default function Index() {
 
   return (
     <View style={styles.container}>
-      <Button title="Log in" onPress={handleLogin} />
+      <View style={styles.content}>
+        <AppText variant="h1" fontWeight="600" textAlign="center">
+          Welcome!
+        </AppText>
+      </View>
+
+      <View style={styles.loginButton}>
+        <Button title="Log in" onPress={handleLogin} />
+      </View>
     </View>
   );
 }
@@ -19,10 +28,17 @@ export default function Index() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    justifyContent: "flex-end",
-    alignItems: "center",
     backgroundColor: COLORS.primary,
     paddingHorizontal: 16,
     paddingVertical: 70,
+  },
+  content: {
+    flex: 1,
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  loginButton: {
+    justifyContent: "flex-end",
+    alignItems: "center",
   },
 });

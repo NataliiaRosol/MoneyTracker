@@ -13,7 +13,7 @@ export const ScreenWrapper = ({ children }: Props) => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: COLORS.primary,
+    backgroundColor: COLORS.white,
     padding: 16,
   },
 });

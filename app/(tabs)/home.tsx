@@ -1,5 +1,5 @@
 import { View, Text, StyleSheet } from "react-native";
-import { ScreenWrapper } from "../components/ui/ScreenWrapper/ScreenWrapper";
+import { ScreenWrapper } from "../components/ui/common/ScreenWrapper/ScreenWrapper";
 
 export default function Home() {
   return (

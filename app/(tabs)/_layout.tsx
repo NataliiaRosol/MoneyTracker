@@ -10,12 +10,25 @@ const Layout = ({ children }: Props) => {
   return (
     <Tabs
       screenOptions={{
-        tabBarStyle: { backgroundColor: COLORS.primary }, // фон таб-бару
-        headerStyle: { backgroundColor: COLORS.primary }, // фон шапки, якщо є
-        headerTitleStyle: { color: COLORS.textPrimary }, // колір заголовку
+        // tabBarStyle: { backgroundColor: COLORS.primary }, // фон таб-бару футера
+        headerStyle: {
+          borderBottomWidth: 0,
+          shadowColor: "transparent", //прибрати ios
+          elevation: 0, // прибрати android
+          height: 120,
+          justifyContent: "flex-end",
+          paddingBottom: 16,
+        }, // фон шапки
+        headerTitleStyle: { color: COLORS.textPrimary, fontSize: 20 }, // колір заголовку
       }}
     >
-      <Tabs.Screen name="home" options={{ title: "Home" }} />
+      <Tabs.Screen
+        name="home"
+        options={{
+          title: "Home",
+          headerShown: false, // прибираємо header
+        }}
+      />
       <Tabs.Screen name="transactions" options={{ title: "Transactions" }} />
       <Tabs.Screen name="categories" options={{ title: "Categories" }} />
       <Tabs.Screen name="settings" options={{ title: "Settings" }} />
