@@ -1,13 +1,13 @@
-import { COLORS } from "@/app/constants/colors";
-import { FC } from "react";
-import { StyleSheet, TouchableOpacity } from "react-native";
-import AppText from "../Text/Text";
+import { COLORS } from '@/constants/colors';
+import { FC } from 'react';
+import { StyleSheet, TouchableOpacity } from 'react-native';
+import AppText from '../Text/Text';
 
 type Props = {
   title: string;
   onPress: () => void;
   disabled?: boolean;
-  variant?: "primary" | "secondary";
+  variant?: 'primary' | 'secondary';
 };
 
 const Button: FC<Props> = ({ title, onPress, disabled }) => {
@@ -28,9 +28,9 @@ export default Button;
 
 const styles = StyleSheet.create({
   button: {
-    width: "100%",
-    justifyContent: "center",
-    alignItems: "center",
+    width: '100%',
+    justifyContent: 'center',
+    alignItems: 'center',
     paddingHorizontal: 20,
     paddingVertical: 16,
     borderRadius: 30,

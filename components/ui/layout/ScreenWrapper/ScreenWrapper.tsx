@@ -1,6 +1,6 @@
-import { COLORS } from "@/app/constants/colors";
-import React from "react";
-import { View, StyleSheet } from "react-native";
+import { COLORS } from '@/constants/colors';
+import React from 'react';
+import { View, StyleSheet } from 'react-native';
 
 type Props = {
   children: React.ReactNode;

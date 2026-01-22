@@ -1,5 +1,5 @@
-import { View, Text, StyleSheet } from "react-native";
-import { ScreenWrapper } from "../components/ui/common/ScreenWrapper/ScreenWrapper";
+import { View, Text, StyleSheet } from 'react-native';
+import { ScreenWrapper } from '../../components/ui/layout/ScreenWrapper/ScreenWrapper';
 
 export default function Transactions() {
   return (
@@ -14,7 +14,7 @@ export default function Transactions() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    justifyContent: "center",
-    alignItems: "center",
+    justifyContent: 'center',
+    alignItems: 'center',
   },
 });

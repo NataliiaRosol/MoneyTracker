@@ -1,29 +1,29 @@
-import { COLORS } from "@/app/constants/colors";
-import { FC, ReactNode } from "react";
-import { StyleSheet, Text } from "react-native";
+import { COLORS } from '@/constants/colors';
+import { FC, ReactNode } from 'react';
+import { StyleSheet, Text } from 'react-native';
 
 type TextVariant =
-  | "h1"
-  | "h2"
-  | "cardTitle"
-  | "body"
-  | "secondary"
-  | "caption"
-  | "amount";
+  | 'h1'
+  | 'h2'
+  | 'cardTitle'
+  | 'body'
+  | 'secondary'
+  | 'caption'
+  | 'amount';
 
-type FontWeight = "400" | "500" | "600" | "700" | "800" | "900";
+type FontWeight = '400' | '500' | '600' | '700' | '800' | '900';
 
 type Props = {
   children: ReactNode;
   variant?: TextVariant;
   textColor?: string;
   fontWeight?: FontWeight;
-  textAlign?: "left" | "center" | "right";
+  textAlign?: 'left' | 'center' | 'right';
 };
 
 const AppText: FC<Props> = ({
   children,
-  variant = "body",
+  variant = 'body',
   textColor,
   fontWeight,
   textAlign,
@@ -52,15 +52,15 @@ const styles = StyleSheet.create({
 
   h1: {
     fontSize: 28,
-    fontWeight: "700",
+    fontWeight: '700',
   },
   h2: {
     fontSize: 20,
-    fontWeight: "600",
+    fontWeight: '600',
   },
   cardTitle: {
     fontSize: 16,
-    fontWeight: "600",
+    fontWeight: '600',
   },
   body: {
     fontSize: 16,
@@ -73,6 +73,6 @@ const styles = StyleSheet.create({
   },
   amount: {
     fontSize: 22,
-    fontWeight: "700",
+    fontWeight: '700',
   },
 });

@@ -1,13 +1,13 @@
-import { StyleSheet, View } from "react-native";
-import { COLORS } from "./constants/colors";
-import Button from "./components/ui/common/Button/Button";
-import { useRouter } from "expo-router";
-import AppText from "./components/ui/common/Text/Text";
+import { StyleSheet, View } from 'react-native';
+import { COLORS } from '../constants/colors';
+import Button from '../components/ui/common/Button/Button';
+import { useRouter } from 'expo-router';
+import AppText from '../components/ui/common/Text/Text';
 
 export default function Index() {
   const router = useRouter();
   const handleLogin = () => {
-    router.push("/home");
+    router.push('/home');
   };
 
   return (
@@ -34,11 +34,11 @@ const styles = StyleSheet.create({
   },
   content: {
     flex: 1,
-    justifyContent: "center",
-    alignItems: "center",
+    justifyContent: 'center',
+    alignItems: 'center',
   },
   loginButton: {
-    justifyContent: "flex-end",
-    alignItems: "center",
+    justifyContent: 'flex-end',
+    alignItems: 'center',
   },
 });
