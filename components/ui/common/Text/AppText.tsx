@@ -72,7 +72,7 @@ const styles = StyleSheet.create({
     fontSize: 12,
   },
   amount: {
-    fontSize: 22,
+    fontSize: 38,
     fontWeight: '700',
   },
 });

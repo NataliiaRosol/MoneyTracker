@@ -2,7 +2,7 @@ import { StyleSheet, View } from 'react-native';
 import { COLORS } from '../constants/colors';
 import Button from '../components/ui/common/Button/Button';
 import { useRouter } from 'expo-router';
-import AppText from '../components/ui/common/Text/Text';
+import AppText from '../components/ui/common/Text/AppText';
 
 export default function Index() {
   const router = useRouter();

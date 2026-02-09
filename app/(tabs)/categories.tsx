@@ -3,7 +3,7 @@ import { ScreenWrapper } from '../../components/ui/layout/ScreenWrapper/ScreenWr
 
 export default function Categories() {
   return (
-    <ScreenWrapper>
+    <ScreenWrapper withHeader>
       <View style={styles.container}>
         <Text style={{ fontSize: 20 }}>Categories</Text>
       </View>

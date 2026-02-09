@@ -1,7 +1,7 @@
 import { COLORS } from '@/constants/colors';
 import { FC } from 'react';
 import { StyleSheet, TouchableOpacity } from 'react-native';
-import AppText from '../Text/Text';
+import AppText from '../Text/AppText';
 
 type Props = {
   title: string;

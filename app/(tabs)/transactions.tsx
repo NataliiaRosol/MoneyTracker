@@ -3,7 +3,7 @@ import { ScreenWrapper } from '../../components/ui/layout/ScreenWrapper/ScreenWr
 
 export default function Transactions() {
   return (
-    <ScreenWrapper>
+    <ScreenWrapper withHeader>
       <View style={styles.container}>
         <Text style={{ fontSize: 20 }}>Transactions</Text>
       </View>
@@ -13,8 +13,8 @@ export default function Transactions() {
 
 const styles = StyleSheet.create({
   container: {
-    flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
+    // flex: 1,
+    // justifyContent: 'center',
+    // alignItems: 'center',
   },
 });
